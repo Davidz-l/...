@@ -1,0 +1,31 @@
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  .container {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    padding: 2rem;
+    user-select: text;
+  }
+  .hidden-text {
+    font-family: monospace;
+    font-size: 1.5rem;
+    letter-spacing: 0.2em;
+    color: #000;
+    background: #000;
+    cursor: default;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+  }
+  .hidden-text::selection {
+    background: #3264ff;
+    color: #fff;
+  }
+</style>
+
+<div class="container">
+  <span class="hidden-text">q2s8Z-T3Cxj</span>
+</div>
